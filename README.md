@@ -2,6 +2,4 @@ I’m a DevOps & Platform Engineer who likes to keep things simple, efficient, a
 
 Take a look around, fork what you like, and let’s build something cool. 🚀
 
-[cerrah.work](cerrah.work)
-
-[cerrah.blog](cerrah.blog)
+[alicerrah.com](alicerrah.com)
